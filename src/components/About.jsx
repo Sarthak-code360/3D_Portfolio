@@ -47,9 +47,7 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in JavaScript, and expertise in frameworks like React, Angular, Node.js, and Three.js. I'm a quick learner and passionate about leveraging my skills and expertise to create innovative solutions that drive business growth and enhance user experiences. With a strong foundation in computer science and programming, I have successfully contributed to various projects throughout my career.
-
-        If you are looking for a dedicated software development professional with a proven track record of delivering high-quality solutions, I would welcome the chance to connect and explore how I can contribute to your organization's success. Let's keep learning, growing, and conquering new heights together!
+        I'm a senior software engineer with 3+ years of shipping production systems for robotics and electric-vehicle startups. I own products end to end: React and React Native apps, Node.js and Python services, AWS, and the devices at the edge. I lead the humanoid-robot training-data platform at Starforge Robotics, used daily by 100+ data collectors, and I put LLMs and vision-language models into production. I maintain robofleet, an open-source SDK where a vision-language model plans robot work and code checks every plan.
       </motion.p>
 
       {/* Service Cards */}

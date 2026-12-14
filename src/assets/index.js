@@ -26,15 +26,21 @@ import elgaroma from "./company/elgaroma.png";
 import ibm from "./company/ibm.png";
 import incubator from "./company/incubator.png";
 import mazout from "./company/mazout.png";
+import starforge from "./company/starforge.svg";
 
 import carrent from "./carrent.png";
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
 import evMonitor from "./evMonitor.jpg";
 import whiteboard from './whiteboard.jpg';
+import buildo from './buildo.png';
+import robofleet from './robofleet.png';
+import ota from './ota.png';
 
 export {
   logo,
+  starforge,
+  buildo,
+  robofleet,
+  ota,
   backend,
   creator,
   mobile,
@@ -61,8 +67,6 @@ export {
   incubator,
   mazout,
   carrent,
-  jobit,
-  tripguide,
   evMonitor,
   whiteboard,
 };

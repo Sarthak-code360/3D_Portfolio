@@ -43,7 +43,7 @@ const Contact = () => {
           from_name: form.name,
           to_name: "Sarthak Mishra",
           from_email: form.email,
-          to_email: "sarthakmishra3032002@gmail.com",
+          to_email: "sarthakmishra.contact@gmail.com",
           message: form.message,
         },
         // PublicID

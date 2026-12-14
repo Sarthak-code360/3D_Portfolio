@@ -19,8 +19,8 @@ const Hero = () => {
             Hi, I'm <span className='text-[#915EFF]'>Sarthak</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            Building bridges between dreams <br className='sm:block hidden' />
-            and reality !!
+            Senior software engineer. I build AI, robotics <br className='sm:block hidden' />
+            and full-stack products end to end.
           </p>
         </div>
       </div>

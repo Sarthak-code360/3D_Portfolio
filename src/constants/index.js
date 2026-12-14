@@ -15,14 +15,15 @@ import {
   git,
   figma,
   python,
-  flask,
   mazout,
+  starforge,
+  buildo,
+  robofleet,
+  ota,
   elgaroma,
   ibm,
   incubator,
   carrent,
-  jobit,
-  tripguide,
   threejs,
   evMonitor,
   whiteboard,
@@ -44,22 +45,10 @@ export const navLinks = [
 ];
 
 const services = [
-  {
-    title: "Web Developer",
-    icon: web,
-  },
-  {
-    title: "React Native Developer",
-    icon: mobile,
-  },
-  {
-    title: "Backend Developer",
-    icon: backend,
-  },
-  {
-    title: "Python Developer",
-    icon: creator,
-  },
+  { title: "Full-Stack Engineer", icon: web },
+  { title: "React Native Apps", icon: mobile },
+  { title: "AI & LLM Systems", icon: creator },
+  { title: "Robotics & IoT", icon: backend },
 ];
 
 const technologies = [
@@ -123,41 +112,50 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Software Engineer",
-    company_name: "Mazout",
+    title: "Senior Software Engineer (Contract)",
+    company_name: "Starforge Robotics",
+    icon: starforge,
+    iconBg: "#0b0b0b",
+    date: "Sep 2026 - Present",
+    points: [
+      "Lead engineer for Buildo, Starforge's humanoid-robot training-data platform, used daily by 100+ data collectors. Built its mobile apps, web portal, review dashboards and model-serving service; its data now trains the company's VLA robot models.",
+      "Built the React Native app that pairs with three devices at once (stereo camera glasses and two motion-capture gloves), streams live video and hand tracking at up to 30 fps, and records 1-hour sessions.",
+      "Designed the encrypted recording pipeline that syncs both cameras, both gloves and audio on one timeline and uploads a full session in about a minute, resuming after network drops.",
+      "Shipped review dashboards (Next.js, PostgreSQL, Prisma) where 10+ admins approve sessions, and a developer portal with a marketplace of 40+ robot skills and an in-browser MuJoCo simulator.",
+    ],
+  },
+  {
+    title: "Senior Software Engineer",
+    company_name: "Mazout Electric",
     icon: mazout,
     iconBg: "#FFF",
-    date: "Jun 2024 - Present",
+    date: "Jun 2024 - Sep 2026",
     points: [
-      "Led the full-stack development of a React Native application using Expo, TypeScript, and JavaScript, integrating with a Node.js backend via gRPC for seamless real-time communication.",
-      "Implemented Bluetooth-based hardware authentication and real-time data streaming from devices to the app, leveraging MongoDB for data storage and Socket.IO for real-time updates.",
-      "Developed features to track GPS, Geofencing, Immobilization, monitor hardware battery health, and ensure continuous device connectivity, providing comprehensive telemetry and analytics.",
-      "Engineered a robust system architecture to handle hardware-to-server data flow, optimizing app performance and ensuring a seamless user experience with dynamic data presentation.",
+      "Built the real-time backend that links the company's electric vehicles to operators (Node.js, MQTT, MongoDB, WebSockets, WebRTC), with live telemetry, acknowledged remote commands and access-controlled teleoperation.",
+      "Integrated a GPU-backed YOLO and VLA vision pipeline into the vehicle control loop, keeping end-to-end latency under 250 ms.",
+      "Built React and TypeScript fleet dashboards and Next.js admin portals; cut UI render time by 35% and reduced peak database load by 40% with Redis caching and cursor-based pagination.",
+      "Built an order-automation pipeline with the Anthropic Claude API and FastAPI, and mentored 3 engineers while leading architecture decisions and code reviews.",
     ],
   },
   {
-    title: "Software Developer Intern",
-    company_name: "Innovation Incubator",
+    title: "Software Development Engineer Intern",
+    company_name: "Amity Innovation Incubator",
     icon: incubator,
     iconBg: "#FFF",
-    date: "May 2023 - July 2023",
+    date: "May 2023 - Sep 2023",
     points: [
-      "Developing and maintaining the software called IMS using Angular, Node.js, and other related technologies.",
-      "Working in a team environment, I actively collaborated with fellow developers, project managers, and stakeholders. I participated in code reviews and provided valuable feedback to enhance code quality and project efficiency.",
-      "Took on the responsibility of identifying and resolving bugs and issues within the IMS. Engaged in troubleshooting activities to ensure a smooth user experience.",
-      "Embraced Agile development practices, participating in daily stand-ups, sprint planning, and retrospectives. This Agile approach allowed the team to adapt quickly to changing requirements and deliver incremental updates to the IMS.",
+      "Built multi-tenant portals with Angular, Node.js, PHP and PostgreSQL for 15+ incubated startups.",
+      "Tuned SQL queries to cut page-load time by 30%.",
     ],
   },
   {
-    title: "SalesForce Developer Intern",
-    company_name: "SmartBridge IBM",
+    title: "Salesforce Developer Intern",
+    company_name: "SmartBridge (IBM)",
     icon: ibm,
     iconBg: "#FFF",
     date: "May 2023 - Jun 2023",
     points: [
-      "Have honed my skills in various aspects of the Salesforce platform, empowering businesses with robust and customized solutions.",
-      "Have hands-on experience in creating visually appealing and functional Visualforce pages and components. These components enhance the user experience and streamline workflows, contributing to increased productivity.",
-      "With a strong foundation in CRM, data management, security, Apex, and Visualforce, I am equipped to tackle complex Salesforce projects and deliver exceptional results.",
+      "Built Visualforce pages and Apex logic on the Salesforce platform, covering CRM data management and security.",
     ],
   },
   {
@@ -167,10 +165,7 @@ const experiences = [
     iconBg: "#000",
     date: "Mar 2023 - Apr 2023",
     points: [
-      "Developing and maintaining web applications using React Native and other related technologies.",
-      "Developed a Task Tracking mobile application using React Native. The app offers users a convenient and efficient way to manage their tasks by providing various essential features.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Demonstrated my proficiency in state management, user interface design, and data persistence on mobile devices.",
+      "Built a task-tracking mobile app in React Native with local data persistence and state management.",
     ],
   },
 ];
@@ -204,87 +199,72 @@ const testimonials = [
 
 const projects = [
   {
-    name: "X1: EV Monitor & Controller",
+    name: "Buildo: Robot Data Platform",
     description:
-      "This mobile app, built with React Native's cross-platform capabilities, delivers a seamless, native-like experience on both Android and iOS. It empowers vendors to efficiently manage inventory, process orders, and verify product authenticity. The app's development involves React Native, database integration, API connectivity, and a well-crafted UI/UX design to ensure a complete and robust user experience.",
+      "Starforge's platform for collecting humanoid-robot training data: a React Native capture app for camera glasses and motion-capture gloves, an encrypted recording pipeline, review dashboards and a developer portal with a skills marketplace and MuJoCo simulator. Used daily by 100+ data collectors.",
     tags: [
-      {
-        name: "react-native",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "expo",
-        color: "green-text-gradient",
-      },
-      {
-        name: "typescript",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "ble-manager",
-        color: "blue-text-gradient",
-      },
+      { name: "react-native", color: "blue-text-gradient" },
+      { name: "nextjs", color: "green-text-gradient" },
+      { name: "prisma", color: "pink-text-gradient" },
+      { name: "mujoco", color: "blue-text-gradient" },
+    ],
+    image: buildo,
+    live_link: "https://portal.starforgerobotics.com",
+    source_code_link: "https://github.com/ScalingPhysicalAI/buildo",
+  },
+  {
+    name: "robofleet",
+    description:
+      "Open-source Python SDK on PyPI that turns a plain-English request into a robot-fleet plan with a vision-language model. Code checks every plan: it rejects unknown robots and tasks that would drain a battery below reserve, and falls back to rules when the model is unavailable.",
+    tags: [
+      { name: "python", color: "blue-text-gradient" },
+      { name: "qwen-vlm", color: "green-text-gradient" },
+      { name: "vllm", color: "pink-text-gradient" },
+      { name: "mqtt", color: "blue-text-gradient" },
+    ],
+    image: robofleet,
+    live_link: "https://pypi.org/project/robofleet",
+    live_label: "PyPI",
+    source_code_link: "https://github.com/Sarthak-code360/robofleet",
+  },
+  {
+    name: "Real-Time EV Control Platform",
+    description:
+      "The IoT backend and apps behind Mazout's electric vehicles: live battery, GPS and motion telemetry, remote commands with delivery confirmation, teleoperation over WebRTC, and a vision pipeline in the control loop under 250 ms.",
+    tags: [
+      { name: "nodejs", color: "blue-text-gradient" },
+      { name: "mqtt", color: "green-text-gradient" },
+      { name: "webrtc", color: "pink-text-gradient" },
+      { name: "react-native", color: "blue-text-gradient" },
     ],
     image: evMonitor,
-    source_code_link: "https://github.com/Mazout-Electric/vendor-application",
+    live_link: "https://sarthaks-project.notion.site/Production-Grade-Real-Time-IoT-Platform-for-Vehicle-Control-Edge-Intelligence-32ebb50fca31802993bce3294923f1ad",
+    live_label: "Case study",
+  },
+  {
+    name: "Secure Firmware Updates over Bluetooth",
+    description:
+      "A custom BLE transfer protocol (512-byte chunks, an acknowledgement per chunk, automatic retries) that updates device firmware from a phone with no internet. Firmware is ECDSA-signed and verified before flashing; signing keys never leave the backend.",
+    tags: [
+      { name: "ble-gatt", color: "blue-text-gradient" },
+      { name: "ecdsa", color: "green-text-gradient" },
+      { name: "react-native", color: "pink-text-gradient" },
+    ],
+    image: ota,
+    live_link: "https://sarthaks-project.notion.site/Secure-OTA-Firmware-Update-System-over-BLE-32fbb50fca31801facecc87766ffd832",
+    live_label: "Case study",
   },
   {
     name: "DoodleDash: Real-time Whiteboard",
     description:
-      "It's an innovative real-time, multi-user interactive whiteboard that allows users to draw, annotate, and share in real-time, supporting seamless collaboration. It features text recognition to convert handwritten text into computerized text, enhancing productivity across educational and professional settings. With live updates, shape recognition, undo/redo functionality, and user-specific permissions.",
+      "A multi-user whiteboard with live drawing, shape recognition, undo and redo, per-user permissions, and handwriting-to-text with Tesseract.js.",
     tags: [
-      {
-        name: "nextjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "typescript",
-        color: "green-text-gradient",
-      },
-      {
-        name: "socket.io",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "tesseractjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "nodejs",
-        color: "green-text-gradient",
-      },
+      { name: "nextjs", color: "blue-text-gradient" },
+      { name: "typescript", color: "green-text-gradient" },
+      { name: "socket.io", color: "pink-text-gradient" },
     ],
     image: whiteboard,
     source_code_link: "https://github.com/Sarthak-code360/Doodle_Dash",
-  },
-  {
-    name: "Jarvis: Virtual Assistant",
-    description:
-      "Jarvis is an advanced virtual assistant designed to streamline daily tasks and enhance productivity. Built entirely in Python, it offers over 30 powerful features, from managing schedules and answering queries to automating routine processes and engaging in natural conversations. With its robust integration of AI and machine learning, Jarvis is engineered to deliver efficient, intelligent assistance across a wide range of applications.",
-    tags: [
-      {
-        name: "python",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "NLP",
-        color: "green-text-gradient",
-      },
-      {
-        name: "speech-recognition",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "automation",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "API's",
-        color: "green-text-gradient",
-      },
-    ],
-    image: carrent,
-    source_code_link: "https://github.com/Sarthak-code360/Jarvis_Virtual_Assistant",
   },
 ];
 
